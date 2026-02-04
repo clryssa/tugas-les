@@ -1,0 +1,139 @@
+.poppins-black-italic {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100lvh;
+  background-color: rgb(255, 212, 248);
+  margin: 0;
+}
+
+.onboarding div {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  color: rgb(188, 21, 130);
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  margin-top: -10px;
+  text-transform: capitalize;
+  text-shadow: 0 4px 9px rgb(230, 107, 195);
+  letter-spacing: 1px;
+}
+
+.judul{
+  margin-left: 30px;
+}
+
+.onboarding button {
+  border: 3px solid rgb(220, 64, 166);
+  background-color: #ffcaf4;
+  width: 75px;
+  height: 50px;
+  text-align: center;
+  border-radius: 5px;
+  cursor: pointer;
+  color: rgb(190, 17, 115);
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  transition: all 0.1s ease;
+  margin-top: 58px;
+  position: absolute;
+  left: 49%;     
+  transform: translateX(-48%)
+}
+
+.result h3 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  color: rgb(244, 50, 134);
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  text-transform: capitalize;
+  text-shadow: 0 4px 9px rgb(230, 107, 195);
+  letter-spacing: 1px;
+}
+
+.correct {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  color: rgb(123, 8, 56);
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  margin-top: -20px;
+  text-transform: capitalize;
+  text-shadow: 0 4px 9px rgb(230, 107, 195);
+  letter-spacing: 1px;
+}
+
+.wrong {
+  font-family: "Poppins", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  color: rgb(123, 8, 56);
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  justify-content: center;
+  margin-top: -20px;
+  text-transform: capitalize;
+  text-shadow: 0 4px 9px rgb(230, 107, 195);
+  letter-spacing: 1px;
+}
+
+.onboarding button:hover {
+  box-shadow: 0 0 14px rgba(241, 66, 160, 0.534);
+}
+
+.container {
+  width: fit-content;
+  height: fit-content;
+}
+
+.question {
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 50px;
+  color: rgb(188, 21, 130);
+}
+
+.answer {
+  display: flex;
+  gap: 35px;
+  font-size: 33px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.answer button {
+  border: 3px solid rgb(220, 64, 166);
+  background-color: #ffcaf4;
+  width: 85px;
+  text-align: center;
+  line-height: 60px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: rgb(190, 17, 115);
+  font-family: "Poppins", sans-serif;
+  font-size: 28px;
+  transition: all 0.1s ease;
+  position: relative;
+}
+
+.answer button:hover {
+  box-shadow: 0 0 14px rgba(241, 66, 160, 0.534);
+}

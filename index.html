@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="onboarding">
+    <div class="judul">kuis matematika📖</div>
+        <div>
+            <p>klik tombol untuk mulai👇</p>
+            <button onclick="startQuiz()" class="start">start</button>
+        </div>
+    </div>
+    <div class="container" hidden>
+        <div class="question poppins-black-italic">21 - 27</div>
+
+        <div class="answer">
+            <button>10</button>
+            <button>6</button>
+            <button>22</button>
+            <button>110</button>
+            <button>90</button>
+        </div>
+    </div>
+    <div class="result"hidden>
+        <h3>jumlah jawaban benar:</h3>
+        <h1 class="correct">= 90</h1>
+        <h3>jumlah jawaban salah:</h3>
+        <h1 class="wrong">90</h1>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
